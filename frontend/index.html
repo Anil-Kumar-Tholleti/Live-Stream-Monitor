@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FOX Live Stream Monitor</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="title">
+        <h1>FOX Live Monitor</h1>
+        <p id="clock"></p>
+      </div>
+      <div class="controls">
+        <div class="status">
+          <span id="status-indicator" class="dot red"></span>
+          <span id="status-text">Stopped</span>
+        </div>
+        <button id="start-btn">Start</button>
+        <button id="stop-btn" class="secondary">Stop</button>
+      </div>
+    </header>
+    <main>
+      <section class="latency">
+        <h2>Latency</h2>
+        <p id="latency-info">—</p>
+      </section>
+      <section class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Timestamp (UTC)</th>
+              <th>Video Start</th>
+              <th>Video End</th>
+              <th>Transcript</th>
+              <th>Summary</th>
+              <th>Latency (ms)</th>
+            </tr>
+          </thead>
+          <tbody id="records-table"></tbody>
+        </table>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
